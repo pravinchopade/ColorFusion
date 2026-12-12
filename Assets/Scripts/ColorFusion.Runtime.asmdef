@@ -1,0 +1,23 @@
+{
+  "name": "ColorFusion.Runtime",
+  "rootNamespace": "ColorFusion",
+  "references": [
+    "Unity.TextMeshPro",
+    "Unity.InputSystem",
+    "GoogleMobileAds",
+    "GoogleMobileAds.Core",
+    "GoogleMobileAds.Common",
+    "GoogleMobileAds.Ump",
+    "Google.Play.Games",
+    "Unity.Notifications.Android"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

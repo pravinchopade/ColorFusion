@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="50" result="Passed" total="50" passed="50" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:25Z" duration="0.1641286">
+  <test-suite type="TestSuite" id="1000" name="Color Fusion" fullname="Color Fusion" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:25Z" duration="0.164129" total="50" passed="50" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1057" name="ColorFusion.Tests.EditMode.dll" fullname="C:/Development/Games/ColorFusion/Library/ScriptAssemblies/ColorFusion.Tests.EditMode.dll" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:25Z" duration="0.147830" total="50" passed="50" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="18140" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1058" name="ColorFusion" fullname="ColorFusion" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:25Z" duration="0.147241" total="50" passed="50" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1059" name="Tests" fullname="ColorFusion.Tests" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:25Z" duration="0.147012" total="50" passed="50" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1060" name="EditMode" fullname="ColorFusion.Tests.EditMode" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:25Z" duration="0.146718" total="50" passed="50" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="BoardModelTests" fullname="ColorFusion.Tests.EditMode.BoardModelTests" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" testcasecount="45" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.100751" total="45" passed="45" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1050" name="FindBestHintSwipe_PrefersMergeDirection" fullname="ColorFusion.Tests.EditMode.BoardModelTests.FindBestHintSwipe_PrefersMergeDirection" methodname="FindBestHintSwipe_PrefersMergeDirection" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="181892701" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.021371" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1046" name="GameModeCatalog_ClampsLevelAndProducesDeterministicDailyGoal" fullname="ColorFusion.Tests.EditMode.BoardModelTests.GameModeCatalog_ClampsLevelAndProducesDeterministicDailyGoal" methodname="GameModeCatalog_ClampsLevelAndProducesDeterministicDailyGoal" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="694707893" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.015986" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1047" name="GameModeCatalog_Has50LevelsAndCalculatesStars" fullname="ColorFusion.Tests.EditMode.BoardModelTests.GameModeCatalog_Has50LevelsAndCalculatesStars" methodname="GameModeCatalog_Has50LevelsAndCalculatesStars" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="972464422" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000350" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1039" name="HasAnyValidMoves_ReturnsFalse_WhenFullAndNoAdjacentMixes" fullname="ColorFusion.Tests.EditMode.BoardModelTests.HasAnyValidMoves_ReturnsFalse_WhenFullAndNoAdjacentMixes" methodname="HasAnyValidMoves_ReturnsFalse_WhenFullAndNoAdjacentMixes" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="371740242" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000987" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1040" name="HasAnyValidMoves_ReturnsTrue_WhenFullButAdjacentMergeExists" fullname="ColorFusion.Tests.EditMode.BoardModelTests.HasAnyValidMoves_ReturnsTrue_WhenFullButAdjacentMergeExists" methodname="HasAnyValidMoves_ReturnsTrue_WhenFullButAdjacentMergeExists" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="397557629" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000328" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1030" name="InitializeBoard_SpawnsTwoPrimaryTilesAndSetsNextPreview" fullname="ColorFusion.Tests.EditMode.BoardModelTests.InitializeBoard_SpawnsTwoPrimaryTilesAndSetsNextPreview" methodname="InitializeBoard_SpawnsTwoPrimaryTilesAndSetsNextPreview" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1228169016" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.002595" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1019" name="Matrix_ComplementaryPairs_ProducePrism" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_ComplementaryPairs_ProducePrism" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.004855" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1013" name="Matrix_ComplementaryPairs_ProducePrism(Orange,Blue)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_ComplementaryPairs_ProducePrism(Orange,Blue)" methodname="Matrix_ComplementaryPairs_ProducePrism" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1774867834" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000479" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1014" name="Matrix_ComplementaryPairs_ProducePrism(Blue,Orange)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_ComplementaryPairs_ProducePrism(Blue,Orange)" methodname="Matrix_ComplementaryPairs_ProducePrism" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1380696575" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000174" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1015" name="Matrix_ComplementaryPairs_ProducePrism(Green,Red)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_ComplementaryPairs_ProducePrism(Green,Red)" methodname="Matrix_ComplementaryPairs_ProducePrism" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1709296610" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000146" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1016" name="Matrix_ComplementaryPairs_ProducePrism(Red,Green)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_ComplementaryPairs_ProducePrism(Red,Green)" methodname="Matrix_ComplementaryPairs_ProducePrism" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1143284201" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000145" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1017" name="Matrix_ComplementaryPairs_ProducePrism(Purple,Yellow)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_ComplementaryPairs_ProducePrism(Purple,Yellow)" methodname="Matrix_ComplementaryPairs_ProducePrism" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="665498764" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000156" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1018" name="Matrix_ComplementaryPairs_ProducePrism(Yellow,Purple)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_ComplementaryPairs_ProducePrism(Yellow,Purple)" methodname="Matrix_ComplementaryPairs_ProducePrism" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1568011552" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000143" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1029" name="Matrix_IncompatibleColors_DoNotMerge" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.003114" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1021" name="Matrix_IncompatibleColors_DoNotMerge(Red,Red)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge(Red,Red)" methodname="Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="638959819" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000353" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1022" name="Matrix_IncompatibleColors_DoNotMerge(Yellow,Yellow)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge(Yellow,Yellow)" methodname="Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="833295796" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000218" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1023" name="Matrix_IncompatibleColors_DoNotMerge(Blue,Blue)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge(Blue,Blue)" methodname="Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1190296610" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000163" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1024" name="Matrix_IncompatibleColors_DoNotMerge(Orange,Green)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge(Orange,Green)" methodname="Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1341493101" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000158" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1025" name="Matrix_IncompatibleColors_DoNotMerge(Orange,Red)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge(Orange,Red)" methodname="Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1173458091" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000160" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1026" name="Matrix_IncompatibleColors_DoNotMerge(Gold,Gold)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge(Gold,Gold)" methodname="Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1371294915" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000157" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1027" name="Matrix_IncompatibleColors_DoNotMerge(Gold,Prism)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge(Gold,Prism)" methodname="Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="422155543" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000157" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1028" name="Matrix_IncompatibleColors_DoNotMerge(Prism,Red)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_IncompatibleColors_DoNotMerge(Prism,Red)" methodname="Matrix_IncompatibleColors_DoNotMerge" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="44009889" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000157" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1008" name="Matrix_PrimaryPairs_ProduceExpectedSecondaries" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_PrimaryPairs_ProduceExpectedSecondaries" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.002556" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1002" name="Matrix_PrimaryPairs_ProduceExpectedSecondaries(Red,Yellow,Orange)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_PrimaryPairs_ProduceExpectedSecondaries(Red,Yellow,Orange)" methodname="Matrix_PrimaryPairs_ProduceExpectedSecondaries" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="896441738" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000468" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1003" name="Matrix_PrimaryPairs_ProduceExpectedSecondaries(Yellow,Red,Orange)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_PrimaryPairs_ProduceExpectedSecondaries(Yellow,Red,Orange)" methodname="Matrix_PrimaryPairs_ProduceExpectedSecondaries" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1612292763" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000190" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1004" name="Matrix_PrimaryPairs_ProduceExpectedSecondaries(Yellow,Blue,Green)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_PrimaryPairs_ProduceExpectedSecondaries(Yellow,Blue,Green)" methodname="Matrix_PrimaryPairs_ProduceExpectedSecondaries" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="246967907" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000185" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1005" name="Matrix_PrimaryPairs_ProduceExpectedSecondaries(Blue,Yellow,Green)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_PrimaryPairs_ProduceExpectedSecondaries(Blue,Yellow,Green)" methodname="Matrix_PrimaryPairs_ProduceExpectedSecondaries" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1927324441" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000167" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1006" name="Matrix_PrimaryPairs_ProduceExpectedSecondaries(Blue,Red,Purple)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_PrimaryPairs_ProduceExpectedSecondaries(Blue,Red,Purple)" methodname="Matrix_PrimaryPairs_ProduceExpectedSecondaries" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1606444797" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000162" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1007" name="Matrix_PrimaryPairs_ProduceExpectedSecondaries(Red,Blue,Purple)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_PrimaryPairs_ProduceExpectedSecondaries(Red,Blue,Purple)" methodname="Matrix_PrimaryPairs_ProduceExpectedSecondaries" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="675027773" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000165" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1020" name="Matrix_PrismPlusPrism_ProducesSupernova" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_PrismPlusPrism_ProducesSupernova" methodname="Matrix_PrismPlusPrism_ProducesSupernova" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1049332127" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000244" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1012" name="Matrix_SameSecondaryPairs_ProduceRadiant" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_SameSecondaryPairs_ProduceRadiant" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.001340" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1009" name="Matrix_SameSecondaryPairs_ProduceRadiant(Orange,Orange,Gold)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_SameSecondaryPairs_ProduceRadiant(Orange,Orange,Gold)" methodname="Matrix_SameSecondaryPairs_ProduceRadiant" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="510461672" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000287" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1010" name="Matrix_SameSecondaryPairs_ProduceRadiant(Green,Green,Emerald)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_SameSecondaryPairs_ProduceRadiant(Green,Green,Emerald)" methodname="Matrix_SameSecondaryPairs_ProduceRadiant" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1575515813" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000153" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1011" name="Matrix_SameSecondaryPairs_ProduceRadiant(Purple,Purple,Violet)" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Matrix_SameSecondaryPairs_ProduceRadiant(Purple,Purple,Violet)" methodname="Matrix_SameSecondaryPairs_ProduceRadiant" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1504685813" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000135" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1041" name="PreviewSwipe_MatchesSwipeMergeCountAndDoesNotMutateBoard" fullname="ColorFusion.Tests.EditMode.BoardModelTests.PreviewSwipe_MatchesSwipeMergeCountAndDoesNotMutateBoard" methodname="PreviewSwipe_MatchesSwipeMergeCountAndDoesNotMutateBoard" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="2014213925" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.001606" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1048" name="ShuffleBoard_ClearsDeadlockAndGuaranteesValidMoves" fullname="ColorFusion.Tests.EditMode.BoardModelTests.ShuffleBoard_ClearsDeadlockAndGuaranteesValidMoves" methodname="ShuffleBoard_ClearsDeadlockAndGuaranteesValidMoves" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1907187561" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.002272" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1042" name="Swipe_CornerSupernova_ClearsInBoundsAndAwardsAccurateNeighborBonus" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Swipe_CornerSupernova_ClearsInBoundsAndAwardsAccurateNeighborBonus" methodname="Swipe_CornerSupernova_ClearsInBoundsAndAwardsAccurateNeighborBonus" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1051954231" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.006393" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1034" name="Swipe_FourSameSecondaries_ProducesTwoRadiants" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Swipe_FourSameSecondaries_ProducesTwoRadiants" methodname="Swipe_FourSameSecondaries_ProducesTwoRadiants" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1655590043" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000525" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1035" name="Swipe_IncompatibleColors_BlockEachOther" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Swipe_IncompatibleColors_BlockEachOther" methodname="Swipe_IncompatibleColors_BlockEachOther" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="241118228" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000411" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1031" name="Swipe_InvalidMove_DoesNotSpawnOrModifyBoard" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Swipe_InvalidMove_DoesNotSpawnOrModifyBoard" methodname="Swipe_InvalidMove_DoesNotSpawnOrModifyBoard" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1443466252" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000399" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1032" name="Swipe_Left_MergesPrimaryIntoSecondaryAndSpawnsNextTile" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Swipe_Left_MergesPrimaryIntoSecondaryAndSpawnsNextTile" methodname="Swipe_Left_MergesPrimaryIntoSecondaryAndSpawnsNextTile" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="2064194509" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000647" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="Swipe_PrismPlusPrism_TriggersSupernovaAndClears3x3" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Swipe_PrismPlusPrism_TriggersSupernovaAndClears3x3" methodname="Swipe_PrismPlusPrism_TriggersSupernovaAndClears3x3" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1056848528" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000512" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="Swipe_SingleMergePerTilePerSwipe_BlocksChainMergeInOneSwipe" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Swipe_SingleMergePerTilePerSwipe_BlocksChainMergeInOneSwipe" methodname="Swipe_SingleMergePerTilePerSwipe_BlocksChainMergeInOneSwipe" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="435407677" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000577" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1049" name="Swipe_TracksHighestColorAndBestComboAcrossUndo" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Swipe_TracksHighestColorAndBestComboAcrossUndo" methodname="Swipe_TracksHighestColorAndBestComboAcrossUndo" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1249148820" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.001722" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1045" name="TryRestoreState_RoundTripsValidDataAndRejectsCorruptedData" fullname="ColorFusion.Tests.EditMode.BoardModelTests.TryRestoreState_RoundTripsValidDataAndRejectsCorruptedData" methodname="TryRestoreState_RoundTripsValidDataAndRejectsCorruptedData" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="655212310" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.001897" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1043" name="Undo_AfterBleach_ReportsConsumedMoveFalseAndRestoresTile" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Undo_AfterBleach_ReportsConsumedMoveFalseAndRestoresTile" methodname="Undo_AfterBleach_ReportsConsumedMoveFalseAndRestoresTile" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1932918382" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.001114" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="Undo_AfterSwipe_ReportsConsumedMoveTrue" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Undo_AfterSwipe_ReportsConsumedMoveTrue" methodname="Undo_AfterSwipe_ReportsConsumedMoveTrue" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1013803700" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000418" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="Undo_RestoresPreviousBoardStateAndScore" fullname="ColorFusion.Tests.EditMode.BoardModelTests.Undo_RestoresPreviousBoardStateAndScore" methodname="Undo_RestoresPreviousBoardStateAndScore" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="1824547242" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000723" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1038" name="UseBleach_RemovesTileAndDecrementsUses" fullname="ColorFusion.Tests.EditMode.BoardModelTests.UseBleach_RemovesTileAndDecrementsUses" methodname="UseBleach_RemovesTileAndDecrementsUses" classname="ColorFusion.Tests.EditMode.BoardModelTests" runstate="Runnable" seed="943617823" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.000453" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1051" name="ProgressionAndScoreTests" fullname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests" classname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:25Z" duration="0.043415" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1056" name="ColorFusionTheme_SwitchesModesCleanly" fullname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests.ColorFusionTheme_SwitchesModesCleanly" methodname="ColorFusionTheme_SwitchesModesCleanly" classname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests" runstate="Runnable" seed="1164687102" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:24Z" duration="0.006814" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="DailyChallengeManager_GetSolvedDaysInMonth_CountsUpToTodayUtc" fullname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests.DailyChallengeManager_GetSolvedDaysInMonth_CountsUpToTodayUtc" methodname="DailyChallengeManager_GetSolvedDaysInMonth_CountsUpToTodayUtc" classname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests" runstate="Runnable" seed="62025640" result="Passed" start-time="2026-12-12 16:50:24Z" end-time="2026-12-12 16:50:25Z" duration="0.007420" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1055" name="LeaderboardService_SubmitScore_PopulatesLocalFallback" fullname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests.LeaderboardService_SubmitScore_PopulatesLocalFallback" methodname="LeaderboardService_SubmitScore_PopulatesLocalFallback" classname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests" runstate="Runnable" seed="563548893" result="Passed" start-time="2026-12-12 16:50:25Z" end-time="2026-12-12 16:50:25Z" duration="0.007963" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="LevelManager_StartAndWin_UnlocksNextAndSavesStars" fullname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests.LevelManager_StartAndWin_UnlocksNextAndSavesStars" methodname="LevelManager_StartAndWin_UnlocksNextAndSavesStars" classname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests" runstate="Runnable" seed="1543297180" result="Passed" start-time="2026-12-12 16:50:25Z" end-time="2026-12-12 16:50:25Z" duration="0.002703" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1054" name="MainMenuController_DailyChallengeAfterCompletion_OpensCalendarInsteadOfRestarting" fullname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests.MainMenuController_DailyChallengeAfterCompletion_OpensCalendarInsteadOfRestarting" methodname="MainMenuController_DailyChallengeAfterCompletion_OpensCalendarInsteadOfRestarting" classname="ColorFusion.Tests.EditMode.ProgressionAndScoreTests" runstate="Runnable" seed="1052961158" result="Passed" start-time="2026-12-12 16:50:25Z" end-time="2026-12-12 16:50:25Z" duration="0.015364" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/pravi/AppData/LocalLow/Agastya Solutions/Color Fusion\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

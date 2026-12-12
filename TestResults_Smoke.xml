@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-12 11:55:21Z" end-time="2026-12-12 11:55:22Z" duration="1.0842462">
+  <test-suite type="TestSuite" id="1019" name="Color Fusion" fullname="Color Fusion" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-12-12 11:55:21Z" end-time="2026-12-12 11:55:22Z" duration="1.084246" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1031" name="ColorFusion.Tests.PlayMode.dll" fullname="C:/Development/Games/ColorFusion/Library/ScriptAssemblies/ColorFusion.Tests.PlayMode.dll" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-12-12 11:55:21Z" end-time="2026-12-12 11:55:22Z" duration="1.072226" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="24780" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1032" name="ColorFusion" fullname="ColorFusion" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-12-12 11:55:21Z" end-time="2026-12-12 11:55:22Z" duration="1.071102" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1033" name="Tests" fullname="ColorFusion.Tests" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-12-12 11:55:21Z" end-time="2026-12-12 11:55:22Z" duration="1.070454" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1034" name="PlayMode" fullname="ColorFusion.Tests.PlayMode" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-12-12 11:55:21Z" end-time="2026-12-12 11:55:22Z" duration="1.069812" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1020" name="BoardControllerPlayModeTests" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-12-12 11:55:21Z" end-time="2026-12-12 11:55:22Z" duration="1.067459" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1030" name="GameScene_MainHub_EventSystemAndButtonsClickable" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.GameScene_MainHub_EventSystemAndButtonsClickable" methodname="GameScene_MainHub_EventSystemAndButtonsClickable" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="1125541332" result="Failed" start-time="2026-12-12 11:55:21Z" end-time="2026-12-12 11:55:22Z" duration="1.045228" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[Unhandled log message: '[Exception] MissingReferenceException: The object of type 'UnityEngine.AudioSource' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                  <stack-trace><![CDATA[UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) (at <ce4b698a1545417984c287b50b67fc95>:0)
+UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) (at <ce4b698a1545417984c287b50b67fc95>:0)
+UnityEngine.AudioSource.SetPitch (UnityEngine.AudioSource source, System.Single pitch) (at <54ac3c3485a3493ca2bbf79e023cedb4>:0)
+UnityEngine.AudioSource.set_pitch (System.Single value) (at <54ac3c3485a3493ca2bbf79e023cedb4>:0)
+ColorFusion.Services.AudioService.PlaySfx (UnityEngine.AudioClip clip, System.Single volume, System.Single pitch) (at Assets/Scripts/Services/AudioService.cs:123)
+ColorFusion.Services.AudioService.PlayButtonClick () (at Assets/Scripts/Services/AudioService.cs:129)
+ColorFusion.UI.MainMenuController.OpenSettings () (at Assets/Scripts/UI/MainMenuController.cs:873)
+UnityEngine.Events.InvokableCall.Invoke () (at <ce4b698a1545417984c287b50b67fc95>:0)
+UnityEngine.Events.UnityEvent.Invoke () (at <ce4b698a1545417984c287b50b67fc95>:0)
+UnityEngine.UI.Button.Press () (at ./Library/PackageCache/com.unity.ugui@e13c0366db78/Runtime/UGUI/UI/Core/Button.cs:71)
+UnityEngine.UI.Button.OnPointerClick (UnityEngine.EventSystems.PointerEventData eventData) (at ./Library/PackageCache/com.unity.ugui@e13c0366db78/Runtime/UGUI/UI/Core/Button.cs:115)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IPointerClickHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@e13c0366db78/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at ./Library/PackageCache/com.unity.ugui@e13c0366db78/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.EventSystems.ExecuteEvents:ExecuteHierarchy(GameObject, BaseEventData, EventFunction`1)
+ColorFusion.Tests.PlayMode.<GameScene_MainHub_EventSystemAndButtonsClickable>d__13:MoveNext() (at Assets/Tests/PlayMode/BoardControllerPlayModeTests.cs:366)
+UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[Font Asset [LiberationSans SDF - Fallback] Units Per EM set to 2048. Please commit the newly serialized value.
+Placeholder ConsentInformationClient
+Placeholder ConsentInformationClient
+Consent Info updated.
+The character used for Ellipsis is not available in font asset [InstrumentSans_SDF] or any potential fallbacks. Switching Text Overflow mode to Truncate.
+MissingReferenceException: The object of type 'UnityEngine.AudioSource' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: source
+UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) (at <ce4b698a1545417984c287b50b67fc95>:0)
+UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) (at <ce4b698a1545417984c287b50b67fc95>:0)
+UnityEngine.AudioSource.SetPitch (UnityEngine.AudioSource source, System.Single pitch) (at <54ac3c3485a3493ca2bbf79e023cedb4>:0)
+UnityEngine.AudioSource.set_pitch (System.Single value) (at <54ac3c3485a3493ca2bbf79e023cedb4>:0)
+ColorFusion.Services.AudioService.PlaySfx (UnityEngine.AudioClip clip, System.Single volume, System.Single pitch) (at Assets/Scripts/Services/AudioService.cs:123)
+ColorFusion.Services.AudioService.PlayButtonClick () (at Assets/Scripts/Services/AudioService.cs:129)
+ColorFusion.UI.MainMenuController.OpenSettings () (at Assets/Scripts/UI/MainMenuController.cs:873)
+UnityEngine.Events.InvokableCall.Invoke () (at <ce4b698a1545417984c287b50b67fc95>:0)
+UnityEngine.Events.UnityEvent.Invoke () (at <ce4b698a1545417984c287b50b67fc95>:0)
+UnityEngine.UI.Button.Press () (at ./Library/PackageCache/com.unity.ugui@e13c0366db78/Runtime/UGUI/UI/Core/Button.cs:71)
+UnityEngine.UI.Button.OnPointerClick (UnityEngine.EventSystems.PointerEventData eventData) (at ./Library/PackageCache/com.unity.ugui@e13c0366db78/Runtime/UGUI/UI/Core/Button.cs:115)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IPointerClickHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@e13c0366db78/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at ./Library/PackageCache/com.unity.ugui@e13c0366db78/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.EventSystems.ExecuteEvents:ExecuteHierarchy(GameObject, BaseEventData, EventFunction`1)
+ColorFusion.Tests.PlayMode.<GameScene_MainHub_EventSystemAndButtonsClickable>d__13:MoveNext() (at Assets/Tests/PlayMode/BoardControllerPlayModeTests.cs:366)
+UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+
+Saving results to: C:/Users/pravi/AppData/LocalLow/Agastya Solutions/Color Fusion\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

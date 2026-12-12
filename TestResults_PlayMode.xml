@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="14" result="Passed" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:49Z" duration="4.3818671">
+  <test-suite type="TestSuite" id="1023" name="Color Fusion" fullname="Color Fusion" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:49Z" duration="4.381867" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1039" name="ColorFusion.Tests.PlayMode.dll" fullname="C:/Development/Games/ColorFusion/Library/ScriptAssemblies/ColorFusion.Tests.PlayMode.dll" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:49Z" duration="4.370650" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="14188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1040" name="ColorFusion" fullname="ColorFusion" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:49Z" duration="4.369627" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1041" name="Tests" fullname="ColorFusion.Tests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:49Z" duration="4.369200" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1042" name="PlayMode" fullname="ColorFusion.Tests.PlayMode" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:49Z" duration="4.368796" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1024" name="BoardControllerPlayModeTests" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:49Z" duration="4.366728" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1031" name="BoardController_BleachConfirmOnRelease_CancelsOffTileAndErasesOnSameTile" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.BoardController_BleachConfirmOnRelease_CancelsOffTileAndErasesOnSameTile" methodname="BoardController_BleachConfirmOnRelease_CancelsOffTileAndErasesOnSameTile" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="1573657543" result="Passed" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:45Z" duration="0.399346" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="BoardController_BleachLastTileGuardAndEmptyBoardRespawn" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.BoardController_BleachLastTileGuardAndEmptyBoardRespawn" methodname="BoardController_BleachLastTileGuardAndEmptyBoardRespawn" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="2110273850" result="Passed" start-time="2026-12-12 16:50:45Z" end-time="2026-12-12 16:50:46Z" duration="0.571165" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1030" name="BoardController_RecoverFromDeadlockIfNeeded_ClearsGameOver" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.BoardController_RecoverFromDeadlockIfNeeded_ClearsGameOver" methodname="BoardController_RecoverFromDeadlockIfNeeded_ClearsGameOver" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="1002479759" result="Passed" start-time="2026-12-12 16:50:46Z" end-time="2026-12-12 16:50:46Z" duration="0.355596" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="BoardController_StuckAnimationLock_AutoRecoversWithinTimeout" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.BoardController_StuckAnimationLock_AutoRecoversWithinTimeout" methodname="BoardController_StuckAnimationLock_AutoRecoversWithinTimeout" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="1155466840" result="Passed" start-time="2026-12-12 16:50:46Z" end-time="2026-12-12 16:50:47Z" duration="0.956738" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+]]></output>
+              </test-case>
+              <test-case id="1038" name="BoardController_ZeroBoosters_AlwaysAttemptRewardedAd" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.BoardController_ZeroBoosters_AlwaysAttemptRewardedAd" methodname="BoardController_ZeroBoosters_AlwaysAttemptRewardedAd" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="812115712" result="Passed" start-time="2026-12-12 16:50:47Z" end-time="2026-12-12 16:50:47Z" duration="0.010254" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1025" name="ClassicGame_SaveAndRestore_SurvivesControllerRecreation" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.ClassicGame_SaveAndRestore_SurvivesControllerRecreation" methodname="ClassicGame_SaveAndRestore_SurvivesControllerRecreation" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="2009059995" result="Passed" start-time="2026-12-12 16:50:47Z" end-time="2026-12-12 16:50:47Z" duration="0.009122" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1026" name="CorruptedSavedGame_IsSafelyDiscardedOnStartup" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.CorruptedSavedGame_IsSafelyDiscardedOnStartup" methodname="CorruptedSavedGame_IsSafelyDiscardedOnStartup" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="733303003" result="Passed" start-time="2026-12-12 16:50:47Z" end-time="2026-12-12 16:50:47Z" duration="0.003833" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1029" name="DailyChallengeManager_SeventhCompletionInMonth_GrantsBleachMilestone" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.DailyChallengeManager_SeventhCompletionInMonth_GrantsBleachMilestone" methodname="DailyChallengeManager_SeventhCompletionInMonth_GrantsBleachMilestone" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="34020609" result="Passed" start-time="2026-12-12 16:50:47Z" end-time="2026-12-12 16:50:47Z" duration="0.024547" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1027" name="GameManager_BackNavigationDuringGameplay_ClosesSettingsModalBeforeGameplayExit" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.GameManager_BackNavigationDuringGameplay_ClosesSettingsModalBeforeGameplayExit" methodname="GameManager_BackNavigationDuringGameplay_ClosesSettingsModalBeforeGameplayExit" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="1772625452" result="Passed" start-time="2026-12-12 16:50:47Z" end-time="2026-12-12 16:50:47Z" duration="0.023350" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="GameManager_FirstTimeDailyChallenge_DisablesHudRestartAndArchiveKeepsIt" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.GameManager_FirstTimeDailyChallenge_DisablesHudRestartAndArchiveKeepsIt" methodname="GameManager_FirstTimeDailyChallenge_DisablesHudRestartAndArchiveKeepsIt" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="1543532896" result="Passed" start-time="2026-12-12 16:50:47Z" end-time="2026-12-12 16:50:47Z" duration="0.025274" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1035" name="GameScene_GameplayTouch_Boosters_VictoryBounds_And_StageFilter" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.GameScene_GameplayTouch_Boosters_VictoryBounds_And_StageFilter" methodname="GameScene_GameplayTouch_Boosters_VictoryBounds_And_StageFilter" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="286167521" result="Passed" start-time="2026-12-12 16:50:47Z" end-time="2026-12-12 16:50:48Z" duration="1.401792" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Font Asset [LiberationSans SDF - Fallback] Units Per EM set to 2048. Please commit the newly serialized value.
+Placeholder ConsentInformationClient
+Placeholder ConsentInformationClient
+Consent Info updated.
+The character used for Ellipsis is not available in font asset [DynaPuff_SDF] or any potential fallbacks. Switching Text Overflow mode to Truncate.
+]]></output>
+              </test-case>
+              <test-case id="1034" name="GameScene_MainHub_EventSystemAndButtonsClickable" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.GameScene_MainHub_EventSystemAndButtonsClickable" methodname="GameScene_MainHub_EventSystemAndButtonsClickable" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="1313098343" result="Passed" start-time="2026-12-12 16:50:48Z" end-time="2026-12-12 16:50:49Z" duration="0.505107" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Placeholder ConsentInformationClient
+Placeholder ConsentInformationClient
+Consent Info updated.
+The character used for Ellipsis is not available in font asset [DynaPuff_SDF] or any potential fallbacks. Switching Text Overflow mode to Truncate.
+]]></output>
+              </test-case>
+              <test-case id="1032" name="GameUIController_DailyVictory_PopulatesRunStatsAndShareAndPeek" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.GameUIController_DailyVictory_PopulatesRunStatsAndShareAndPeek" methodname="GameUIController_DailyVictory_PopulatesRunStatsAndShareAndPeek" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="1293932026" result="Passed" start-time="2026-12-12 16:50:49Z" end-time="2026-12-12 16:50:49Z" duration="0.025403" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="TileView_SwipePreviewStates_HaveDistinctScaleAlphaAndSelectionRing" fullname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests.TileView_SwipePreviewStates_HaveDistinctScaleAlphaAndSelectionRing" methodname="TileView_SwipePreviewStates_HaveDistinctScaleAlphaAndSelectionRing" classname="ColorFusion.Tests.PlayMode.BoardControllerPlayModeTests" runstate="Runnable" seed="924947600" result="Passed" start-time="2026-12-12 16:50:49Z" end-time="2026-12-12 16:50:49Z" duration="0.031924" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/pravi/AppData/LocalLow/Agastya Solutions/Color Fusion\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

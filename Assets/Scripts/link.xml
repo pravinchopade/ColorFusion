@@ -1,0 +1,9 @@
+<linker>
+    <assembly fullname="Google.Play.Games" ignoreIfMissing="1">
+        <namespace fullname="GooglePlayGames" preserve="all" />
+    </assembly>
+    <assembly fullname="ColorFusion.Runtime" ignoreIfMissing="1">
+        <type fullname="ColorFusion.Core.GameManager/ClassicSaveData" preserve="all" />
+        <type fullname="ColorFusion.Gameplay.BoardController/BoardSaveData" preserve="all" />
+    </assembly>
+</linker>
